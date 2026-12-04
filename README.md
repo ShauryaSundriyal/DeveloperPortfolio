@@ -20,3 +20,11 @@ My personal portfolio website and learning roadmap.
 ## Connect with me
 - GitHub: https://github.com/ShauryaSundriyal
 - LinkedIn: Add your LinkedIn profile URL here
+## Project Structure
+
+- Linux/ – Linux system information and command outputs
+- ShellScripts/ – Bash automation scripts
+- API/ – API response data and documentation
+- Portfolio/ – Resume and learning roadmap
+- Screenshots/ – Project demonstration screenshots
+- index.html – Personal portfolio website
