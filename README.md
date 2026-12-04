@@ -28,3 +28,18 @@ My personal portfolio website and learning roadmap.
 - Portfolio/ – Resume and learning roadmap
 - Screenshots/ – Project demonstration screenshots
 - index.html – Personal portfolio website
+## Project Highlights
+
+- Collected Linux system information using terminal commands.
+- Created Bash scripts for system monitoring and automated backups.
+- Retrieved data from GitHub and JSONPlaceholder APIs.
+- Used Git and GitHub for version control.
+- Created a personal portfolio website and published it using GitHub Pages.
+
+## Technologies Used
+
+- Linux and Ubuntu (WSL)
+- Bash
+- Git and GitHub
+- HTML and CSS
+- curl and jq
