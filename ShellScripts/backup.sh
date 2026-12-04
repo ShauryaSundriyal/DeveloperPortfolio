@@ -2,7 +2,7 @@
 #!/bin/bash
 
 # Name: Shaurya Sundriyal
-# Roll Number: YOUR_ROLL_NUMBER
+# Roll Number: 2601730154
 # Date: 04-12-2026
 
 # Check whether source folder is provided
