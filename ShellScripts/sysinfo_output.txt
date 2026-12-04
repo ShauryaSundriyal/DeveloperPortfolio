@@ -1,0 +1,19 @@
+================================
+       SYSTEM INFORMATION
+================================
+
+CPU Information:
+Model name:                              AMD Ryzen 7 7840HS w/ Radeon 780M Graphics
+
+Memory Information:
+Total RAM: 7.4Gi
+Used RAM: 562Mi
+Available RAM: 6.9Gi
+
+Top 3 Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         692  0.7  0.0  34644  7012 ?        S    18:04   0:00 (udev-worker)
+root          89  0.4  0.1  34640 12192 ?        Ss   18:01   0:00 /usr/lib/systemd/systemd-udevd
+root           1  0.4  0.1  24136 15452 ?        Ss   18:01   0:00 /sbin/init
+
+Report generated successfully.
